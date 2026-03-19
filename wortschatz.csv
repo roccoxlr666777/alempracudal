@@ -1,0 +1,66 @@
+Palabra,Categoría,Detalles,Traducción Español
+Mann,Sustantivo,der (m),Hombre
+Frau,Sustantivo,die (f),Mujer
+Kind,Sustantivo,das (n),Niño
+Haus,Sustantivo,das (n),Casa
+Auto,Sustantivo,das (n),Coche / Auto
+Hund,Sustantivo,der (m),Perro
+Katze,Sustantivo,die (f),Gato
+Stadt,Sustantivo,die (f),Ciudad
+Land,Sustantivo,das (n),País
+Wasser,Sustantivo,das (n),Agua
+Buch,Sustantivo,das (n),Libro
+Tisch,Sustantivo,der (m),Mesa
+Stuhl,Sustantivo,der (m),Silla
+Zeit,Sustantivo,die (f),Tiempo
+Woche,Sustantivo,die (f),Semana
+Tag,Sustantivo,der (m),Día
+Jahr,Sustantivo,das (n),Año
+Wort,Sustantivo,das (n),Palabra
+Vertrag,Sustantivo,der (m),Contrato (Término Legal/Negocios)
+Recht,Sustantivo,das (n),Derecho (Término Legal)
+machen,Verbo,Reg / Akk / gemacht,Hacer
+helfen,Verbo,Irreg / Dat / geholfen,Ayudar
+gehen,Verbo,Irreg / (sein) gegangen,Ir / Caminar
+sehen,Verbo,Irreg / Akk / gesehen,Ver
+kaufen,Verbo,Reg / Akk / gekauft,Comprar
+antworten,Verbo,Reg / Dat / geantwortet,Responder
+danken,Verbo,Reg / Dat / gedankt,Agradecer
+gehören,Verbo,Reg / Dat / gehört,Pertenecer a
+geben,Verbo,Irreg / Dat + Akk / gegeben,Dar
+schreiben,Verbo,Irreg / Akk / geschrieben,Escribir
+heute,Adverbio,Tiempo,Hoy
+morgen,Adverbio,Tiempo,Mañana
+gestern,Adverbio,Tiempo,Ayer
+jetzt,Adverbio,Tiempo,Ahora
+bald,Adverbio,Tiempo,Pronto
+groß,Adjetivo,Común,Grande
+klein,Adjetivo,Común,Pequeño
+gut,Adjetivo,Común,Bueno
+schlecht,Adjetivo,Común,Malo
+schnell,Adjetivo,Común,Rápido
+langsam,Adjetivo,Común,Lento
+neu,Adjetivo,Común,Nuevo
+alt,Adjetivo,Común,Viejo
+wichtig,Adjetivo,Común,Importante
+teuer,Adjetivo,Común,Caro
+der / die / das / die,Artículo,Definido,El / La / Los / Las
+ein / eine / ein,Artículo,Indefinido,Un / Una
+mein,Pronombre,Posesivo,Mi / Mío
+dein,Pronombre,Posesivo,Tu / Tuyo
+sein,Pronombre,Posesivo,Su (de él)
+ihr,Pronombre,Posesivo,Su (de ella / de ellos)
+jemand,Pronombre,Indefinido,Alguien
+niemand,Pronombre,Indefinido,Nadie
+etwas,Pronombre,Indefinido,Algo
+nichts,Pronombre,Indefinido,Nada
+aus,Preposición,Dativ,De (origen/materia)
+bei,Preposición,Dativ,En casa de / Junto a
+mit,Preposición,Dativ,Con
+nach,Preposición,Dativ,Hacia (ciudades/países) / Después de
+von,Preposición,Dativ,De (pertenencia/procedencia)
+durch,Preposición,Akkusativ,A través de
+für,Preposición,Akkusativ,Para / Por
+gegen,Preposición,Akkusativ,Contra / Hacia (tiempo)
+ohne,Preposición,Akkusativ,Sin
+um,Preposición,Akkusativ,Alrededor de / A las (hora)
