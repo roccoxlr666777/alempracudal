@@ -3,7 +3,7 @@ Mann,Sustantivo,der (m),Hombre
 Frau,Sustantivo,die (f),Mujer
 Kind,Sustantivo,das (n),Niño
 Haus,Sustantivo,das (n),Casa
-Auto,Sustantivo,das (n),Coche / Auto
+Auto,Sustantivo,das (n),Coche
 Hund,Sustantivo,der (m),Perro
 Katze,Sustantivo,die (f),Gato
 Stadt,Sustantivo,die (f),Ciudad
@@ -17,8 +17,69 @@ Woche,Sustantivo,die (f),Semana
 Tag,Sustantivo,der (m),Día
 Jahr,Sustantivo,das (n),Año
 Wort,Sustantivo,das (n),Palabra
-Vertrag,Sustantivo,der (m),Contrato (Término Legal/Negocios)
-Recht,Sustantivo,das (n),Derecho (Término Legal)
+Vertrag,Sustantivo,der (m),Contrato
+Recht,Sustantivo,das (n),Derecho / Ley
+Beruf,Sustantivo,der (m),Profesión
+Arbeit,Sustantivo,die (f),Trabajo
+Firma,Sustantivo,die (f),Empresa
+Geld,Sustantivo,das (n),Dinero
+Rechnung,Sustantivo,die (f),Factura / Cuenta
+Gesetz,Sustantivo,das (n),Ley
+Anwalt,Sustantivo,der (m),Abogado
+Richter,Sustantivo,der (m),Juez
+Polizei,Sustantivo,die (f),Policía
+Problem,Sustantivo,das (n),Problema
+Lösung,Sustantivo,die (f),Solución
+Frage,Sustantivo,die (f),Pregunta
+Antwort,Sustantivo,die (f),Respuesta
+Name,Sustantivo,der (m),Nombre
+Familie,Sustantivo,die (f),Familia
+Vater,Sustantivo,der (m),Padre
+Mutter,Sustantivo,die (f),Madre
+Bruder,Sustantivo,der (m),Hermano
+Schwester,Sustantivo,die (f),Hermana
+Freund,Sustantivo,der (m),Amigo
+Schule,Sustantivo,die (f),Escuela
+Universität,Sustantivo,die (f),Universidad
+Student,Sustantivo,der (m),Estudiante
+Lehrer,Sustantivo,der (m),Profesor
+Klasse,Sustantivo,die (f),Clase
+Heft,Sustantivo,das (n),Cuaderno
+Stift,Sustantivo,der (m),Bolígrafo
+Papier,Sustantivo,das (n),Papel
+Computer,Sustantivo,der (m),Computadora
+Handy,Sustantivo,das (n),Teléfono móvil
+Telefon,Sustantivo,das (n),Teléfono
+Internet,Sustantivo,das (n),Internet
+Nachricht,Sustantivo,die (f),Mensaje / Noticia
+Bild,Sustantivo,das (n),Imagen / Cuadro
+Foto,Sustantivo,das (n),Foto
+Bus,Sustantivo,der (m),Autobús
+Zug,Sustantivo,der (m),Tren
+Flugzeug,Sustantivo,das (n),Avión
+Bahnhof,Sustantivo,der (m),Estación de tren
+Flughafen,Sustantivo,der (m),Aeropuerto
+Straße,Sustantivo,die (f),Calle
+Weg,Sustantivo,der (m),Camino
+Platz,Sustantivo,der (m),Plaza / Lugar
+Wohnung,Sustantivo,die (f),Departamento / Piso
+Zimmer,Sustantivo,das (n),Habitación
+Tür,Sustantivo,die (f),Puerta
+Fenster,Sustantivo,das (n),Ventana
+Bett,Sustantivo,das (n),Cama
+Essen,Sustantivo,das (n),Comida
+Brot,Sustantivo,das (n),Pan
+Fleisch,Sustantivo,das (n),Carne
+Obst,Sustantivo,das (n),Fruta
+Gemüse,Sustantivo,das (n),Verdura
+Kaffee,Sustantivo,der (m),Café
+Tee,Sustantivo,der (m),Té
+Bier,Sustantivo,das (n),Cerveza
+Wein,Sustantivo,der (m),Vino
+Morgen,Sustantivo,der (m),Mañana (el amanecer)
+Abend,Sustantivo,der (m),Tarde/Noche
+Nacht,Sustantivo,die (f),Noche
+Uhr,Sustantivo,die (f),Reloj / Hora
 machen,Verbo,Reg / Akk / gemacht,Hacer
 helfen,Verbo,Irreg / Dat / geholfen,Ayudar
 gehen,Verbo,Irreg / (sein) gegangen,Ir / Caminar
@@ -27,13 +88,25 @@ kaufen,Verbo,Reg / Akk / gekauft,Comprar
 antworten,Verbo,Reg / Dat / geantwortet,Responder
 danken,Verbo,Reg / Dat / gedankt,Agradecer
 gehören,Verbo,Reg / Dat / gehört,Pertenecer a
-geben,Verbo,Irreg / Dat + Akk / gegeben,Dar
+geben,Verbo,Irreg / Dat+Akk / gegeben,Dar
 schreiben,Verbo,Irreg / Akk / geschrieben,Escribir
+arbeiten,Verbo,Reg / Akk / gearbeitet,Trabajar
+lernen,Verbo,Reg / Akk / gelernt,Aprender / Estudiar
+lesen,Verbo,Irreg / Akk / gelesen,Leer
+hören,Verbo,Reg / Akk / gehört,Escuchar
+sprechen,Verbo,Irreg / Akk / gesprochen,Hablar
+sagen,Verbo,Reg / Akk / gesagt,Decir
+fragen,Verbo,Reg / Akk / gefragt,Preguntar
+verstehen,Verbo,Irreg / Akk / verstanden,Entender
+bezahlen,Verbo,Reg / Akk / bezahlt,Pagar
+brauchen,Verbo,Reg / Akk / gebraucht,Necesitar
 heute,Adverbio,Tiempo,Hoy
 morgen,Adverbio,Tiempo,Mañana
 gestern,Adverbio,Tiempo,Ayer
 jetzt,Adverbio,Tiempo,Ahora
 bald,Adverbio,Tiempo,Pronto
+immer,Adverbio,Tiempo,Siempre
+nie,Adverbio,Tiempo,Nunca
 groß,Adjetivo,Común,Grande
 klein,Adjetivo,Común,Pequeño
 gut,Adjetivo,Común,Bueno
@@ -44,23 +117,49 @@ neu,Adjetivo,Común,Nuevo
 alt,Adjetivo,Común,Viejo
 wichtig,Adjetivo,Común,Importante
 teuer,Adjetivo,Común,Caro
-der / die / das / die,Artículo,Definido,El / La / Los / Las
-ein / eine / ein,Artículo,Indefinido,Un / Una
+billig,Adjetivo,Común,Barato
+schön,Adjetivo,Común,Hermoso / Bonito
+hässlich,Adjetivo,Común,Feo
+richtig,Adjetivo,Común,Correcto
+falsch,Adjetivo,Común,Incorrecto
+einfach,Adjetivo,Común,Fácil / Simple
+schwer,Adjetivo,Común,Difícil / Pesado
+frei,Adjetivo,Común,Libre
+offen,Adjetivo,Común,Abierto
+geschlossen,Adjetivo,Común,Cerrado
+der/die/das/die,Artículo,Definido,El / La / Los / Las
+ein/eine/ein,Artículo,Indefinido,Un / Una
+kein/keine/kein,Artículo,Negativo,Ningún / Ninguna
 mein,Pronombre,Posesivo,Mi / Mío
 dein,Pronombre,Posesivo,Tu / Tuyo
-sein,Pronombre,Posesivo,Su (de él)
-ihr,Pronombre,Posesivo,Su (de ella / de ellos)
+sein,Pronombre,Posesivo,Su (de él o ello)
+ihr,Pronombre,Posesivo,Su (de ella o de ellos)
+unser,Pronombre,Posesivo,Nuestro
+euer,Pronombre,Posesivo,Vuestro
+ich/du/er/sie/es,Pronombre,Personal (Nom),Yo / Tú / Él / Ella / Ello
+wir/ihr/sie/Sie,Pronombre,Personal (Nom),Nosotros / Ustedes / Ellos / Usted
 jemand,Pronombre,Indefinido,Alguien
 niemand,Pronombre,Indefinido,Nadie
 etwas,Pronombre,Indefinido,Algo
 nichts,Pronombre,Indefinido,Nada
-aus,Preposición,Dativ,De (origen/materia)
-bei,Preposición,Dativ,En casa de / Junto a
+aus,Preposición,Dativ,De (origen material o geográfico)
+bei,Preposición,Dativ,En (casa/empresa de) / Junto a
 mit,Preposición,Dativ,Con
 nach,Preposición,Dativ,Hacia (ciudades/países) / Después de
-von,Preposición,Dativ,De (pertenencia/procedencia)
+seit,Preposición,Dativ,Desde (tiempo)
+von,Preposición,Dativ,De (pertenencia o procedencia)
+zu,Preposición,Dativ,A / Hacia (personas o lugares específicos)
 durch,Preposición,Akkusativ,A través de
 für,Preposición,Akkusativ,Para / Por
-gegen,Preposición,Akkusativ,Contra / Hacia (tiempo)
+gegen,Preposición,Akkusativ,Contra / Hacia (hora aprox)
 ohne,Preposición,Akkusativ,Sin
-um,Preposición,Akkusativ,Alrededor de / A las (hora)
+um,Preposición,Akkusativ,Alrededor de / A las (hora exacta)
+in,Preposición,Wechselpräposition,En / Dentro de
+an,Preposición,Wechselpräposition,En (contacto vertical)
+auf,Preposición,Wechselpräposition,Sobre (contacto horizontal)
+über,Preposición,Wechselpräposition,Por encima de (sin contacto)
+unter,Preposición,Wechselpräposition,Debajo de
+vor,Preposición,Wechselpräposition,Delante de / Antes de
+hinter,Preposición,Wechselpräposition,Detrás de
+neben,Preposición,Wechselpräposition,Al lado de
+zwischen,Preposición,Wechselpräposition,Entre (dos cosas)
